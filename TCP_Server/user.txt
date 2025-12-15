@@ -1,0 +1,2 @@
+khuse 123 1000
+admin abc 1000
